@@ -3,7 +3,7 @@ import Reveal from './Reveal.tsx'
 import SectionImage from './SectionImage.tsx'
 import { siteImages } from '../assets/images/index.ts'
 
-const VIDEO_SRC = '/videos/Medalign%20Reel-1.mp4'
+const VIDEO_SRC = '/videos/Medalign%20video.mp4'
 
 const highlights = [
   {
