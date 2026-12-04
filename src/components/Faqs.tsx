@@ -24,7 +24,7 @@ const faqs = [
   {
     question: '5. How does qualified consultation pricing work?',
     answer:
-      'Instead of charging a flat monthly listing fee, MedAlign commercial pricing is aligned around qualified consultation opportunities matching your clinic treatment focus.',
+      'Founding Clinics pay $50 per qualified consultation with no flat monthly fee. Founding Clinic spots are limited.',
   },
   {
     question: '6. How are clinics matched with patients?',

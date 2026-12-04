@@ -23,7 +23,7 @@ export default function CommercialModel() {
               A Transparent Partnership Built Around Qualified Consultations.
             </Reveal>
             <Reveal as="p" className="text-slate-600 leading-relaxed" delay={160}>
-              MedAlign follows a consultation based commercial model rather than charging expensive upfront fees or flat monthly listing charges. We align our partnership model with your real practice outcomes.
+              Our Founding Clinic offer has no flat monthly fee and is available to a limited number of clinics.
             </Reveal>
 
             <div className="space-y-4">
@@ -33,9 +33,9 @@ export default function CommercialModel() {
               >
                 <i className="fa-solid fa-circle-check text-brand-royal text-xl mt-0.5"></i>
                 <div>
-                  <h3 className="font-bold text-slate-900">No Flat Monthly Listing Fee</h3>
+                  <h3 className="font-bold text-slate-900">No Flat Monthly Fee for Founding Clinics</h3>
                   <p className="text-xs text-slate-600 mt-0.5">
-                    You do not pay recurring listing fees simply to keep your practice visible on our network.
+                    Founding Clinics pay no monthly platform fee. Spaces are limited.
                   </p>
                 </div>
               </Reveal>
@@ -110,7 +110,7 @@ export default function CommercialModel() {
                   </div>
                   <div>
                     <p className="text-xs text-slate-400">MedAlign Partnership</p>
-                    <p className="text-sm font-bold text-brand-mint mt-1">Qualified Consultation Pricing</p>
+                    <p className="text-sm font-bold text-brand-mint mt-1">Founding Clinic: Pay Per Consultation</p>
                   </div>
                 </div>
               </div>

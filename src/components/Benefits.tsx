@@ -45,7 +45,7 @@ const benefits = [
     iconText: 'text-white',
     title: 'Performance Based Model',
     description:
-      'Commercial pricing based on qualified consultations rather than a flat monthly listing fee.',
+      'Founding Clinics pay per qualified consultation with no flat monthly fee. Limited spots available.',
   },
 ]
 

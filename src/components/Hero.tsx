@@ -37,7 +37,7 @@ export default function Hero() {
                 href="#register"
                 className="bg-brand-royal hover:bg-brand-royal/95 text-white text-center font-bold px-8 py-4 rounded-xl shadow-lg shadow-brand-royal/25 hover:shadow-xl transition-all"
               >
-                Register Your Clinic
+                Become a Founding Clinic
               </a>
               <a
                 href="#how-it-works"
@@ -47,13 +47,13 @@ export default function Hero() {
               </a>
             </Reveal>
             <Reveal
-              className="pt-6 grid grid-cols-3 gap-4 border-t border-slate-100 text-slate-600 text-xs sm:text-sm font-medium"
+              className="pt-6 flex flex-wrap items-center gap-3 sm:gap-5 border-t border-slate-100 text-slate-600 text-xs sm:text-sm font-medium"
               delay={360}
             >
-              <div className="flex items-center space-x-2">
-                <i className="fa-solid fa-circle-check text-brand-steel"></i>
-                <span>No Flat Monthly Fees</span>
-              </div>
+              <span className="inline-flex max-w-full items-center gap-2 rounded-full border border-brand-mint/50 bg-brand-mint/20 px-3 py-1.5 text-left text-[11px] sm:text-xs font-extrabold leading-snug text-brand-royal">
+                <i className="fa-solid fa-circle-check shrink-0"></i>
+                Founding Clinic Offer: No Flat Monthly Fee • Limited Spots
+              </span>
               <div className="flex items-center space-x-2">
                 <i className="fa-solid fa-circle-check text-brand-steel"></i>
                 <span>Verified Requests</span>
@@ -144,6 +144,74 @@ export default function Hero() {
             </Reveal>
           </div>
         </div>
+
+        <Reveal className="mt-14 lg:mt-20" delay={440}>
+          <div className="relative overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl shadow-brand-royal/10">
+            <div className="absolute inset-y-0 left-0 w-1.5 bg-gradient-to-b from-brand-royal via-brand-steel to-brand-mint"></div>
+            <div className="grid lg:grid-cols-12">
+              <div className="relative overflow-hidden bg-slate-900 p-8 text-white sm:p-10 lg:col-span-5 lg:p-12">
+                <div className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-brand-royal/35 blur-3xl"></div>
+                <div className="relative">
+                  <span className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-xs font-bold text-brand-mint">
+                    <span className="h-2 w-2 rounded-full bg-brand-mint animate-pulse"></span>
+                    Limited Founding Clinic spots available
+                  </span>
+                  <h2 className="mt-5 text-3xl font-extrabold tracking-tight sm:text-4xl">
+                    Become a Founding Clinic
+                  </h2>
+                  <p className="mt-4 text-sm leading-relaxed text-slate-300 sm:text-base">
+                    Join MedAlign as one of our first clinics. Limited Founding Clinic spots available.
+                  </p>
+                  <a
+                    href="https://www.getmedalign.com/clinic/founding"
+                    className="mt-7 inline-flex w-full items-center justify-center gap-2 rounded-xl bg-brand-mint px-6 py-3.5 text-sm font-extrabold text-slate-900 transition-all hover:bg-opacity-90 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-mint focus-visible:ring-offset-2 focus-visible:ring-offset-slate-900 sm:w-auto"
+                  >
+                    Claim Your Founding Spot
+                    <i className="fa-solid fa-arrow-right text-xs"></i>
+                  </a>
+                </div>
+              </div>
+
+              <div className="p-8 sm:p-10 lg:col-span-7 lg:p-12">
+                <p className="text-base font-extrabold text-slate-900">Founding Clinic benefits</p>
+                <ul className="mt-6 grid gap-4 sm:grid-cols-2 sm:gap-x-8 sm:gap-y-6">
+                  <li className="flex items-start gap-3">
+                    <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-mint/30 text-brand-royal">
+                      <i className="fa-solid fa-check text-xs"></i>
+                    </span>
+                    <span className="text-sm font-bold leading-relaxed text-slate-800">
+                      $50 per consultation instead of $90
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-mint/30 text-brand-royal">
+                      <i className="fa-solid fa-check text-xs"></i>
+                    </span>
+                    <span className="text-sm font-bold leading-relaxed text-slate-800">
+                      No monthly platform fee
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-mint/30 text-brand-royal">
+                      <i className="fa-solid fa-check text-xs"></i>
+                    </span>
+                    <span className="text-sm font-bold leading-relaxed text-slate-800">
+                      Founding pricing locked in
+                    </span>
+                  </li>
+                  <li className="flex items-start gap-3">
+                    <span className="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-brand-mint/30 text-brand-royal">
+                      <i className="fa-solid fa-check text-xs"></i>
+                    </span>
+                    <span className="text-sm font-bold leading-relaxed text-slate-800">
+                      Priority access to MedAlign
+                    </span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </Reveal>
       </div>
     </section>
   )
