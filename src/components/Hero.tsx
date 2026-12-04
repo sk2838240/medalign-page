@@ -50,10 +50,10 @@ export default function Hero() {
               className="pt-6 flex flex-wrap items-center gap-3 sm:gap-5 border-t border-slate-100 text-slate-600 text-xs sm:text-sm font-medium"
               delay={360}
             >
-              <span className="inline-flex max-w-full items-center gap-2 rounded-full border border-brand-mint/50 bg-brand-mint/20 px-3 py-1.5 text-left text-[11px] sm:text-xs font-extrabold leading-snug text-brand-royal">
-                <i className="fa-solid fa-circle-check shrink-0"></i>
-                Founding Clinic Offer: No Flat Monthly Fee • Limited Spots
-              </span>
+              <div className="flex items-center space-x-2">
+                <i className="fa-solid fa-circle-check text-brand-steel"></i>
+                <span>Founding Clinic Offer</span>
+              </div>
               <div className="flex items-center space-x-2">
                 <i className="fa-solid fa-circle-check text-brand-steel"></i>
                 <span>Verified Requests</span>
