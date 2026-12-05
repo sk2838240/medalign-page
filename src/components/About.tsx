@@ -1,5 +1,6 @@
 import Reveal from './Reveal.tsx'
 import SectionImage from './SectionImage.tsx'
+import aboutSectionImage from '../assets/images/2nd section.jpeg'
 
 export default function About() {
   return (
@@ -77,11 +78,11 @@ export default function About() {
               delay={80}
             >
               <SectionImage
-                src="/images.jpeg"
+                src={aboutSectionImage}
                 alt="Clinic professionals collaborating on patient care."
-                width={640}
-                height={480}
-                className="aspect-[3/2]"
+                width={658}
+                height={466}
+                className="aspect-[658/466]"
                 imgClassName="h-full w-full object-cover"
               />
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-brand-royal/60 via-transparent to-transparent"></div>

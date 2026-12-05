@@ -1,5 +1,6 @@
 import Reveal from './Reveal.tsx'
 import SectionImage from './SectionImage.tsx'
+import healthcareExecutiveLeader from '../assets/images/healthcare-executive-leader.webp'
 
 export default function Hero() {
   return (
@@ -79,12 +80,12 @@ export default function Hero() {
               {/* Clinic Photo Frame */}
               <div className="relative rounded-3xl overflow-hidden border border-slate-100 custom-shadow-lg bg-slate-100">
                 <SectionImage
-                  src="/professiionals.webp"
-                  alt="Clinic professionals in a modern clinical setting."
-                  width={3000}
-                  height={3000}
+                  src={healthcareExecutiveLeader}
+                  alt="Healthcare executive in a professional clinical setting."
+                  width={1411}
+                  height={744}
                   priority
-                  className="aspect-[4/5]"
+                  className="aspect-[16/9]"
                   imgClassName="h-full w-full object-cover"
                 />
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-brand-royal/70 to-transparent"></div>

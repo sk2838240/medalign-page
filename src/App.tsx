@@ -21,9 +21,9 @@ export default function App() {
       <Navbar />
       <main>
         <Hero />
-        <FoundingOffer />
         <About />
         <Problem />
+        <FoundingOffer />
         <HowItWorks />
         <VideoSection />
         <Benefits />
