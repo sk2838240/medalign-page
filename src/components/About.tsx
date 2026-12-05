@@ -67,7 +67,51 @@ export default function About() {
                   <p className="text-sm text-slate-600 mt-1">Clinics receive actionable consultation interest from patients whose clinical needs match their core strengths.</p>
                 </div>
               </Reveal>
+
+              <Reveal
+                className="flex items-start space-x-4 p-4 rounded-xl bg-white shadow-sm border border-slate-100"
+                delay={480}
+              >
+                <div className="w-10 h-10 rounded-lg bg-brand-royal/10 text-brand-royal flex items-center justify-center shrink-0 font-bold">
+                  <i className="fa-solid fa-badge-check"></i>
+                </div>
+                <div>
+                  <h3 className="font-bold text-slate-900">Verified Clinic Network</h3>
+                  <p className="text-sm text-slate-600 mt-1">Clinic and practitioner credentials are reviewed before a profile is activated, helping patients make more confident enquiries.</p>
+                </div>
+              </Reveal>
             </div>
+
+            <Reveal
+              className="rounded-2xl border border-brand-royal/15 bg-white p-5 shadow-sm"
+              delay={560}
+            >
+              <div className="flex items-start gap-3">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-brand-royal/10 text-brand-royal">
+                  <i className="fa-solid fa-route"></i>
+                </span>
+                <div>
+                  <h3 className="font-extrabold text-slate-900">From patient goal to clinic fit</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-slate-600">
+                    A structured path keeps patient intent, clinic scope and consultation relevance connected.
+                  </p>
+                </div>
+              </div>
+              <ol className="mt-4 grid gap-3 sm:grid-cols-3">
+                <li className="rounded-xl bg-slate-50 p-3">
+                  <span className="text-[10px] font-extrabold text-brand-royal">01</span>
+                  <p className="mt-1.5 text-xs font-extrabold text-slate-900">Patient priorities</p>
+                </li>
+                <li className="rounded-xl bg-slate-50 p-3">
+                  <span className="text-[10px] font-extrabold text-brand-royal">02</span>
+                  <p className="mt-1.5 text-xs font-extrabold text-slate-900">Focused matching</p>
+                </li>
+                <li className="rounded-xl bg-slate-50 p-3">
+                  <span className="text-[10px] font-extrabold text-brand-royal">03</span>
+                  <p className="mt-1.5 text-xs font-extrabold text-slate-900">Qualified enquiry</p>
+                </li>
+              </ol>
+            </Reveal>
           </div>
 
           {/* Graphic Column */}

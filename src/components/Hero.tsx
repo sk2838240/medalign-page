@@ -85,7 +85,7 @@ export default function Hero() {
                   width={1411}
                   height={744}
                   priority
-                  className="aspect-[16/9]"
+                  className="aspect-[4/5]"
                   imgClassName="h-full w-full object-cover"
                 />
                 <div className="pointer-events-none absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-brand-royal/70 to-transparent"></div>
