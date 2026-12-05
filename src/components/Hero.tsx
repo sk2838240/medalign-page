@@ -1,6 +1,6 @@
 import Reveal from './Reveal.tsx'
 import SectionImage from './SectionImage.tsx'
-import hipaaMedspaHeroImage from '../assets/images/HIPAA_Medspa_Compliance_-Hero_Image-.webp'
+import medicalSpaClientRetentionImage from '../assets/images/medical-spa-client-retention-c.webp'
 
 export default function Hero() {
   return (
@@ -80,10 +80,10 @@ export default function Hero() {
               {/* Clinic Photo Frame */}
               <div className="relative rounded-3xl overflow-hidden border border-slate-100 custom-shadow-lg bg-slate-100">
                 <SectionImage
-                  src={hipaaMedspaHeroImage}
-                  alt="Clinic professional in a med spa setting."
-                  width={1199}
-                  height={800}
+                  src={medicalSpaClientRetentionImage}
+                  alt="Medical spa treatment setting."
+                  width={1024}
+                  height={768}
                   priority
                   className="aspect-[4/5]"
                   imgClassName="h-full w-full object-cover"
