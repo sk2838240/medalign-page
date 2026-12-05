@@ -24,7 +24,7 @@ export default function About() {
               Making Speciality Clinic Discovery More Meaningful.
             </Reveal>
             <Reveal as="p" className="text-slate-600 leading-relaxed" delay={160}>
-              MedAlign is a patient-to-clinic matching platform that simplifies speciality clinic discovery by evaluating patient requirements and connecting them with suitable med spas and cosmetic clinics offering hormones, peptides, beauty treatments, and body contouring.
+              MedAlign is a patient-to-clinic matching platform that simplifies speciality clinic discovery by evaluating patient requirements, treatment goals, location preferences, and service scope, then connecting patients with suitable med spas and cosmetic clinics offering hormones, peptides, beauty treatments, and body contouring. The structured matching process helps patients reach relevant clinic teams sooner while giving clinics a clearer path to qualified consultation enquiries.
             </Reveal>
 
             {/* 3 Values */}
